@@ -2,7 +2,7 @@
 
 Free public proxies, validated continuously and updated around the clock.
 
-Last Updated: `2026-12-01 21:59:48 UTC`
+Last Updated: `2026-12-01 22:29:50 UTC`
 Total Proxies: `5773`
 
 ## DOWNLOAD
